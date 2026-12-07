@@ -1,4 +1,5 @@
 ## 🏦 Proyecto Big Data – Gestión de Datos Bancarios con Python, MongoDB y GitHub
+
 ## 📘 Descripción General
 
 Este proyecto tiene como objetivo enseñar a los estudiantes los conceptos fundamentales de Big Data, integrando herramientas modernas de desarrollo como Python, MongoDB, Git, y Visual Studio Code.
@@ -8,8 +9,11 @@ El proyecto simula un caso real del sector bancario, desde la creación y depura
 ## 🚀 Fases del Proyecto
 
 ### 🧩 1. Preparación del entorno
+
 ### 📁 2. Generación y limpieza de datos
+
 ### 🍃 3. Almacenamiento en MongoDB
+
 ### 📊 4. Visualización de datos
 
 ## 🧠 Competencias a Desarrollar
@@ -55,6 +59,7 @@ BanacoDigital_2026/
 1. Python 3.10+
 2. MongoDB local (instalado y ejecutando en mongodb://localhost:27017/)
 3. Visual Studio Code con extensiones:
+
 - Python
 - MongoDB for VS Code
 - GitLens
@@ -73,6 +78,7 @@ git remote add origin url
 git remote -v
 git push origin main
 ```
+
 ## 👨‍🏫 Autor
 
 Proyecto desarrollado aplicando conceptos de Big Data, Python y bases de datos NoSQL.
